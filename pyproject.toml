@@ -1,0 +1,17 @@
+[project]
+name = "graduation-thesis"
+version = "0.1.0"
+description = "基于领域本体的证券行政处罚知识图谱构建与语义检索研究"
+readme = "README.md"
+authors = [
+    { name = "623zhu", email = "165797206+623zhu@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+graduation-thesis = "graduation_thesis:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"

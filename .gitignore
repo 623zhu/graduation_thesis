@@ -1,0 +1,24 @@
+# Python & uv
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Environment & secrets
+.env
+
+# Crawled / local large data files
+data/raw/
+data/exports/
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
